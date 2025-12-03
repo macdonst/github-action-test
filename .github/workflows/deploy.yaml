@@ -1,0 +1,18 @@
+name: Deploy Sanity Blueprints
+
+on:
+    push:
+        branches:
+            - main
+    workflow_dispatch:
+
+jobs:
+    deploy:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Deploy blueprints
+              uses: sanity-io/blueprints-action-deploy@v1
+              with:
+                  sanity_token: ${{ secrets.SANITY_AUTH_TOKEN }}
+                  stack_id: "ST-upyt6fpj"
+                  project_id: "upyt6fpj"

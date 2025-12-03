@@ -15,6 +15,7 @@
     "sanity"
   ],
   "dependencies": {
+    "@sanity/functions": "^1.1.0",
     "@sanity/vision": "^4.20.0",
     "react": "^19.1",
     "react-dom": "^19.1",
@@ -23,6 +24,7 @@
     "styled-components": "^6.1.18"
   },
   "devDependencies": {
+    "@sanity/blueprints": "^0.7.0",
     "@sanity/eslint-config-studio": "^5.0.2",
     "@types/react": "^19.1",
     "eslint": "^9.28",
