@@ -13,6 +13,6 @@ jobs:
             - name: Deploy blueprints
               uses: sanity-io/blueprints-action-deploy@v1
               with:
-                  sanity_token: ${{ secrets.SANITY_AUTH_TOKEN }}
-                  stack_id: "ST-upyt6fpj"
-                  project_id: "upyt6fpj"
+                  sanity-token: ${{ secrets.SANITY_AUTH_TOKEN }}
+                  stack-id: "ST-upyt6fpj"
+                  project-id: "upyt6fpj"
